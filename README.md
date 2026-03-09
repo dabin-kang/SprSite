@@ -1,3 +1,27 @@
+SprSite/ (Root Project)
+├── back/ (Spring Boot - API Server)
+│   ├── src/main/java/com/example/demo/
+│   │   ├── config/          # Java 기반 설정 (Security, CORS, JPA 등)
+│   │   ├── controller/      # 프론트엔드의 요청을 받는 접점 (REST API)
+│   │   ├── service/         # 실제 음악 데이터 처리 및 비즈니스 로직
+│   │   ├── repository/      # 데이터베이스 접근 (JPA 인터페이스)
+│   │   └── entity/          # DB 테이블과 매핑되는 Java 클래스
+│   └── src/main/resources/
+│       └── application.properties # 포트, DB 주소 등 설정 정보
+├── front/ (React - UI/UX)
+│   ├── public/              # 정적 파일 보관소
+│   └── src/
+│       ├── assets/          # 이미지(마스코트 디자인), CSS 파일
+│       ├── components/      # 플레이어 바, 네비게이션 등 재사용 컴포넌트
+│       ├── pages/           # 홈, 플레이리스트 등 전체 화면 단위
+│       └── services/        # 백엔드 API와 통신하는 전용 로직
+└── build.gradle             # 프로젝트 전체 의존성 관리 설정
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
